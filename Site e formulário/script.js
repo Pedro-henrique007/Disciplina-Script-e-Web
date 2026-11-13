@@ -1,5 +1,6 @@
 
 const btnTema = document.querySelector('#tema');
+const titulo= document.getElementById("titulo-principal");
 
 btnTema.addEventListener('click', function () {
     document.body.classList.toggle('escuro');
